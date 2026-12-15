@@ -12,6 +12,18 @@
 - [nginx 설정 방법](./ko/introduction/nginx.md)
 - [도메인 변경](./ko/introduction/domain-change.md)
 
+### 사용자 가이드
+
+- [화면으로 따라 하는 설치와 관리자 계정 생성](./ko/guide/install.md)
+- [회원가입, 게시글 작성, 댓글과 검색](./ko/guide/user.md)
+
+### 관리자 가이드
+
+- [대시보드, 사이트 제목과 SEO, 메뉴와 게시판 추가, 디자인](./ko/guide/admin.md)
+- [회원과 콘텐츠 관리](./ko/guide/manage.md)
+- [즐겨찾기와 시스템 설정](./ko/guide/settings.md)
+- [고급 메뉴와 확장 기능 관리](./ko/guide/advanced.md)
+
 ### 확장 기능 제작
 
 - [개요](./ko/plugin/intro.md)
