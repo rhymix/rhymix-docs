@@ -2,27 +2,22 @@
 
 오픈소스 CMS 및 프레임워크, 라이믹스(Rhymix)의 한국어 매뉴얼입니다.
 
-### 개요
+### 사이트 운영자 가이드
 
 - [설치 환경](./ko/introduction/requirements.md)
-- [라이믹스 설치](./ko/introduction/install.md)
+- [라이믹스 설치와 관리자 계정 생성](./ko/introduction/install.md)
+- [사이트 제목과 SEO, 메뉴와 게시판, 디자인 설정](./ko/guide/admin.md)
+- [회원과 콘텐츠 관리](./ko/guide/manage.md)
+- [알림과 사이트 운영 설정](./ko/guide/settings.md)
+- [확장 기능, 다국어, 데이터 이전과 RSS](./ko/guide/advanced.md)
+
+### 업데이트와 서버 관리
+
 - [라이믹스 업데이트](./ko/introduction/update.md)
 - [XE 1.x에서 업그레이드](./ko/introduction/xe-upgrade.md)
 - [서드파티 자료 호환성 체크리스트](./ko/introduction/thirdparty-checklist.md)
 - [nginx 설정 방법](./ko/introduction/nginx.md)
 - [도메인 변경](./ko/introduction/domain-change.md)
-
-### 사용자 가이드
-
-- [화면으로 따라 하는 설치와 관리자 계정 생성](./ko/guide/install.md)
-- [회원가입, 게시글 작성, 댓글과 검색](./ko/guide/user.md)
-
-### 관리자 가이드
-
-- [대시보드, 사이트 제목과 SEO, 메뉴와 게시판 추가, 디자인](./ko/guide/admin.md)
-- [회원과 콘텐츠 관리](./ko/guide/manage.md)
-- [즐겨찾기와 시스템 설정](./ko/guide/settings.md)
-- [고급 메뉴와 확장 기능 관리](./ko/guide/advanced.md)
 
 ### 확장 기능 제작
 
